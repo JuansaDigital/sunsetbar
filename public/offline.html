@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#09090b" />
+    <title>Sin conexión · Sunset Bar</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        padding: 24px;
+        text-align: center;
+        background: radial-gradient(ellipse at top, rgba(249, 115, 22, 0.25), #09090b 60%);
+        color: #fafafa;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      }
+      img { width: 120px; height: 120px; border-radius: 50%; box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.55); }
+      h1 { margin: 0; font-size: 28px; letter-spacing: 0.04em; }
+      p { margin: 0; max-width: 360px; color: #a1a1aa; line-height: 1.5; }
+      button {
+        border: 0;
+        border-radius: 999px;
+        padding: 12px 26px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #09090b;
+        background: linear-gradient(90deg, #fbbf24, #f97316, #f43f5e);
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <img src="/images/logo.png" alt="Sunset Bar" />
+    <h1>Sin conexión</h1>
+    <p>No pudimos cargar Sunset Bar. Revisa tu internet y vuelve a intentarlo.</p>
+    <button onclick="location.reload()">Reintentar</button>
+  </body>
+</html>

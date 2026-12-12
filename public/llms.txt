@@ -1,0 +1,13 @@
+# Sunset Bar Santa Marta
+
+> Bar de cerveza y eventos frente al atardecer en Santa Marta, Colombia. Conocido por su galería de eventos en vivo y el reto oficial "Record Time" de cerveza.
+
+## Secciones Principales
+- [Inicio y Galería de Eventos](/#galeria): Previsualización a pantalla completa de próximos eventos, sesiones de DJ y noches de cerveza.
+- [Dashboard Record Time](/#record-time): Clasificación oficial de concursantes con los mejores tiempos del Beer Challenge en segundos.
+- [Redes Sociales y Ubicación](/#redes): Enlaces oficiales a Instagram (@sunsetbar_santamarta), Facebook, Google Maps, WhatsApp y TikTok.
+
+## Contacto y Redes
+- Ubicación: Santa Marta, Colombia
+- Instagram: https://instagram.com/sunsetbar_santamarta
+- Desarrollado por: Juansa Digital (https://juansadigital.com/ia-lab/)
